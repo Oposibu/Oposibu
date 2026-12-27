@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Abraham
 - 👀 I’m interested in Software Development and Machine Learning
-- 💞️ I’m looking to collaborate on Front End Web Development Project
+- 💞️ I’m looking to collaborate on Software development and Machine learning Project
 - 📫 Reach me on +2348140092574
 
 <!---
